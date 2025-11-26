@@ -39,7 +39,7 @@ Located the fake review containing the hash: "Best book ever 9A878DC8"
    - Concatenated: "excellent bookstorylong" + "005"
    - Computed SHA256 and took first 10 hex characters
 
-**FLAG3**: `FLAG3{d2be26b0c8}`
+**FLAG3**: `FLAG3{afdd0ba277}`
 
 ## Technical Details
 
